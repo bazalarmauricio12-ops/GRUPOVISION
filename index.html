@@ -1,0 +1,1186 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GRUPO VISION | Especialistas en óptica y oftalmología</title>
+
+<meta name="description" content="GRUPO VISION: especialistas en óptica y oftalmología. Conoce nuestros servicios, monturas y opciones de atención en Lima.">
+
+<meta name="keywords" content="GRUPO VISION, óptica, lentes ópticos, monturas, evaluación visual, Lima">
+
+<link rel="icon" type="image/png" href="imagenes/favicon.png">
+    <meta name="description" content="GRUPO VISION. Especialistas en óptica y oftalmología. Conoce nuestros servicios y sedes.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            color: #090130;
+        }
+header {
+    background-color: #ffffff;
+    color: #241044;
+    padding: 15px 8%;
+    border-bottom: 1px solid #eeeaf5;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+      .marca {
+    display: flex;
+    align-items: center;
+}
+
+.marca img {
+    width: 240px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+       nav {
+    margin-top: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+    nav a {
+    color: #241044;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #9473c5;
+}
+
+      
+.inicio {
+    min-height: 520px;
+    padding: 75px 8%;
+    background: #f5f2fa;
+    display: flex;
+    align-items: center;
+}
+
+.inicio-contenido {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 55px;
+    width: 100%;
+}
+
+.inicio-texto {
+    flex: 1;
+}
+
+.inicio-texto h1 {
+    font-size: 46px;
+    color: #241044;
+    margin-bottom: 22px;
+    line-height: 1.15;
+}
+
+.inicio-texto p {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 520px;
+}
+
+
+.inicio-imagen {
+    flex: 1;
+    max-width: 520px;
+}
+
+.inicio-imagen img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 15px;
+    display: block;
+}
+
+
+.boton {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 28px;
+    background: #241044;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background: #56358a;
+}
+
+
+        .inicio h1 {
+            font-size: 42px;
+            color: #03012c;
+            margin-bottom: 18px;
+        }
+
+        .inicio p {
+            font-size: 18px;
+            line-height: 1.6;
+            max-width: 600px;
+        }
+
+        .boton {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 14px 24px;
+            background: #090135;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        section {
+            padding: 65px 8%;
+        }
+
+        section h2 {
+            color: #060029;
+            margin-bottom: 18px;
+            font-size: 30px;
+        }
+
+        footer {
+            background: #000125;
+            color: white;
+            padding: 25px 8%;
+            text-align: center;
+        }
+
+@media (max-width: 768px) {
+
+    .inicio {
+        padding: 50px 6%;
+    }
+
+    .inicio-contenido {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .inicio-texto h1 {
+        font-size: 34px;
+    }
+
+    .inicio-imagen img {
+         height: 260px;
+    width: 100%;
+    }
+
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 14px;
+    }
+}
+
+/* SECCION DE SERVICIOS */
+.servicios {
+    padding: 70px 8%;
+    background-color: #f8f6fc;
+    text-align: center;
+}
+
+.servicios h2 {
+    color: #241044;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.servicios-descripcion {
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+.servicios-contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.servicio {
+    background-color: #ffffff;
+    padding: 35px 25px;
+    border-radius: 12px;
+    width: 250px;
+    box-shadow: 0 4px 15px rgba(36, 16, 68, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.servicio:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 22px rgba(36, 16, 68, 0.15);
+}
+
+.servicio h3 {
+    color: #543080;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.servicio p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* SECCION NOSOTROS */
+.nosotros {
+    padding: 70px 8%;
+    background-color: #ffffff;
+}
+
+.nosotros-contenido {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.nosotros-imagen {
+    flex: 1;
+    max-width: 500px;
+}
+
+.nosotros-imagen img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    display: block;
+}
+
+.nosotros-texto {
+    flex: 1;
+}
+
+.nosotros-texto h2 {
+    color: #241044;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.nosotros-texto p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+@media (max-width: 768px) {
+    .nosotros-contenido {
+        flex-direction: column;
+    }
+
+    .nosotros-imagen {
+        width: 100%;
+    }
+
+    .nosotros-imagen img {
+        height: 260px;
+    }
+}
+
+/* BOTONES DE GOOGLE MAPS */
+.ubicacion a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 22px;
+    background-color: #543080;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.ubicacion a:hover {
+    background-color: #241044;
+    transform: translateY(-3px);
+}
+
+/* AVISO DE ATENCION */
+.aviso-atencion {
+    color: #543080;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* SEPARACION ENTRE LAS SEDES */
+.ubicaciones-contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 35px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.ubicacion {
+    flex: 1 1 260px;
+    max-width: 340px;
+    padding: 30px 25px;
+    margin-bottom: 20px;
+    background-color: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(36, 16, 68, 0.08);
+    text-align: center;
+}
+
+/* DETALLES VISUALES DE LAS SEDES */
+
+.ubicacion {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #eee8f5;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Linea decorativa superior */
+.ubicacion::before {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(90deg, #543080, #9473c5);
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+/* Efecto al pasar el cursor */
+.ubicacion:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(36, 16, 68, 0.14);
+}
+
+/* Titulos de las sedes */
+.ubicacion h3 {
+    color: #543080;
+    font-size: 22px;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #eee8f5;
+}
+
+/* Textos */
+.ubicacion p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+/* Aviso de atencion */
+.ubicacion .aviso-atencion {
+    background-color: #f4effa;
+    padding: 10px;
+    border-radius: 8px;
+    color: #543080;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* SECCION CONTACTO */
+.contacto {
+    padding: 75px 8%;
+    background-color: #f8f6fc;
+    text-align: center;
+}
+
+.contacto h2 {
+    color: #241044;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.contacto-descripcion {
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+.contacto-contenedor {
+    display: flex;
+    justify-content: center;
+}
+
+.contacto-tarjeta {
+    background-color: #ffffff;
+    padding: 35px;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(36, 16, 68, 0.08);
+}
+
+.contacto-tarjeta h3 {
+    color: #543080;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.contacto-tarjeta p {
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.contacto-tarjeta strong {
+    display: block;
+    color: #241044;
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.contacto-tarjeta hr {
+    border: none;
+    border-top: 1px solid #eee8f5;
+    margin: 30px 0;
+}
+
+.contacto-botones {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.contacto-botones a {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 14px;
+    transition: transform 0.3s;
+}
+
+.contacto-botones a:first-child {
+    background-color: #543080;
+}
+
+.contacto-botones a:last-child {
+    background-color: #25D366;
+}
+
+.contacto-botones a:hover {
+    transform: translateY(-3px);
+}
+
+/* CONTACTO EN CELULARES */
+@media (max-width: 768px) {
+    .contacto-tarjeta {
+        padding: 25px 18px;
+    }
+
+    .contacto-botones a {
+        flex: 1;
+        padding: 12px 15px;
+    }
+}
+
+/* BURBUJA FLOTANTE DE WHATSAPP */
+
+.whatsapp-flotante {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 9999;
+}
+
+.whatsapp-boton {
+    width: 60px;
+    height: 60px;
+    border: none;
+    border-radius: 50%;
+    background-color: #25D366;
+    color: white;
+    font-size: 35px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s;
+}
+
+.whatsapp-boton:hover {
+    transform: scale(1.1);
+}
+
+.whatsapp-menu {
+    display: none;
+    position: absolute;
+    bottom: 75px;
+    right: 0;
+    width: 270px;
+    background-color: white;
+    padding: 22px;
+    border-radius: 14px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.18);
+    text-align: center;
+}
+
+.whatsapp-menu.activo {
+    display: block;
+}
+
+.whatsapp-menu h3 {
+    color: #241044;
+    margin-bottom: 10px;
+}
+
+.whatsapp-menu p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.whatsapp-menu a {
+    display: block;
+    background-color: #25D366;
+    color: white;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.whatsapp-menu a:hover {
+    background-color: #1da851;
+}
+
+@media (max-width: 480px) {
+    .whatsapp-flotante {
+        bottom: 18px;
+        right: 18px;
+    }
+}
+
+/* TAMAÑO DEL LOGO EN EL PIE DE PAGINA */
+.pie-marca img {
+    width: 190px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 12px;
+}
+
+/* PIE DE PAGINA */
+.pie-pagina {
+    background-color: #241044;
+    color: #ffffff;
+    padding: 50px 8% 20px;
+}
+
+.pie-contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.pie-marca,
+.pie-enlaces,
+.pie-contacto {
+    flex: 1;
+    min-width: 200px;
+}
+
+.pie-marca img {
+    filter: brightness(0) invert(1);
+}
+
+.pie-marca p {
+    color: #d8cce9;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.pie-pagina h3 {
+    color: #ffffff;
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.pie-enlaces a {
+    display: block;
+    color: #d8cce9;
+    text-decoration: none;
+    margin-bottom: 12px;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.pie-enlaces a:hover {
+    color: #b99ce3;
+}
+
+.pie-contacto p {
+    color: #d8cce9;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.pie-final {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+}
+
+.pie-final p {
+    color: #c9bdd9;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .pie-contenido {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+
+    .pie-marca,
+    .pie-enlaces,
+    .pie-contacto {
+        width: 100%;
+    }
+
+    .pie-marca img {
+        margin: 0 auto 12px;
+    }
+}
+
+/* GALERIA PROFESIONAL */
+.galeria {
+    padding: 80px 8%;
+    background-color: #f8f7fb;
+}
+
+.galeria-encabezado {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 45px;
+}
+
+.galeria-encabezado h2 {
+    color: #241044;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.galeria-encabezado p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.galeria-contenedor {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.galeria-tarjeta {
+    background-color: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(36, 16, 68, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.galeria-tarjeta:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(36, 16, 68, 0.15);
+}
+
+.galeria-tarjeta img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.galeria-tarjeta h3 {
+    color: #241044;
+    font-size: 20px;
+    padding: 20px 20px 8px;
+}
+
+.galeria-tarjeta p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+    padding: 0 20px 24px;
+}
+
+@media (max-width: 768px) {
+    .galeria {
+        padding: 55px 6%;
+    }
+
+    .galeria-encabezado h2 {
+        font-size: 28px;
+    }
+
+    .galeria-contenedor {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .galeria-tarjeta img {
+        height: 240px;
+    }
+}
+
+/* AJUSTES DEL MENU PARA CELULARES */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 15px 5%;
+        gap: 15px;
+    }
+
+    .marca img {
+        max-width: 190px;
+        height: auto;
+    }
+
+    nav {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 6px 8px;
+    }
+}
+
+/* BOTON DEL MENU MOVIL */
+.menu-movil {
+    display: none;
+    background: #241044;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 9px 14px;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* MENU DESPLEGABLE */
+@media (max-width: 768px) {
+    .menu-movil {
+        display: block;
+        align-self: center;
+    }
+
+    header {
+        position: relative;
+    }
+
+    #menuNavegacion {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        gap: 5px;
+        padding: 12px 0;
+    }
+
+    #menuNavegacion.menu-abierto {
+        display: flex;
+    }
+
+    #menuNavegacion a {
+        width: 100%;
+        text-align: center;
+        padding: 12px;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+    <div class="marca">
+        <img src="imagenes/image1.png" alt="Logotipo de GRUPO VISION">
+    </div>
+
+    <nav>
+        
+<button class="menu-movil" onclick="toggleMenu()" aria-label="Abrir menú">
+    ☰
+</button>
+
+<nav id="menuNavegacion">
+    <a href="#inicio" onclick="cerrarMenu()">Inicio</a>
+    <a href="#nosotros" onclick="cerrarMenu()">Nosotros</a>
+    <a href="#servicios" onclick="cerrarMenu()">Servicios</a>
+    <a href="#galeria" onclick="cerrarMenu()">Galería</a>
+    <a href="#sedes" onclick="cerrarMenu()">Sedes</a>
+    <a href="#contacto" onclick="cerrarMenu()">Contacto</a>
+</nav>
+
+    
+    </header>
+
+    <main>
+
+<section class="inicio" id="inicio">
+
+    <div class="inicio-contenido">
+
+        <div class="inicio-texto">
+            <h1>Cuida tu visión, mejora tu calidad de vida</h1>
+
+            <p>
+                En GRUPO VISION somos especialistas en óptica
+                y oftalmología. Te ofrecemos atención personalizada
+                y soluciones visuales pensadas para ti.
+            </p>
+
+            <a class="boton"
+               href="#servicios">
+                Conoce nuestros servicios
+            </a>
+        </div>
+
+        <div class="inicio-imagen">
+            <img src="imagenes/principal.jpg"
+                 alt="Monturas de lentes">
+        </div>
+
+    </div>
+
+</section>
+
+
+       
+<section class="nosotros" id="nosotros">
+    <div class="nosotros-contenido">
+
+        <div class="nosotros-imagen">
+            <img src="imagenes/image2.jpg" alt="Atención óptica de GRUPO VISION">
+        </div>
+
+        <div class="nosotros-texto">
+            <h2>Conoce GRUPO VISION</h2>
+
+            <p>
+                Somos un equipo comprometido con el cuidado
+                de la salud visual, ofreciendo soluciones
+                ópticas y atención personalizada.
+            </p>
+
+            <p>
+                Trabajamos para brindarte una experiencia
+                de atención cercana, profesional y de calidad,
+                ayudándote a encontrar la mejor alternativa
+                para tus necesidades visuales.
+            </p>
+
+            <a href="#contacto" class="boton">
+                Contáctanos
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+        <section class="servicios" id="servicios">
+    <h2>Nuestros servicios</h2>
+    <p class="servicios-descripcion">
+        En GRUPO VISION contamos con soluciones
+        pensadas para el cuidado de tu salud visual.
+    </p>
+
+    <div class="servicios-contenedor">
+
+        <div class="servicio">
+            <h3>Evaluación visual</h3>
+            <p>
+                Atención personalizada para conocer
+                tus necesidades visuales.
+            </p>
+        </div>
+
+        <div class="servicio">
+            <h3>Lentes a medida</h3>
+            <p>
+                Soluciones ópticas adaptadas
+                a cada necesidad.
+            </p>
+        </div>
+
+        <div class="servicio">
+            <h3>Monturas y accesorios</h3>
+            <p>
+                Diferentes estilos de monturas
+                para complementar tu imagen.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- GALERIA DE PRODUCTOS -->
+<section class="galeria" id="galeria">
+    <div class="galeria-encabezado">
+        <h2>Conoce nuestra colección</h2>
+        <p>
+            Descubre diferentes estilos de monturas y soluciones
+            ópticas pensadas para tu comodidad y estilo.
+        </p>
+    </div>
+
+    <div class="galeria-contenedor">
+        <div class="galeria-tarjeta">
+            <img src="imagenes/monturas1.jpg" alt="Monturas modernas">
+            <h3>Monturas modernas</h3>
+            <p>Estilos actuales para cada personalidad.</p>
+        </div>
+
+        <div class="galeria-tarjeta">
+            <img src="imagenes/monturas2.jpg" alt="Lentes ópticos">
+            <h3>Lentes ópticos</h3>
+            <p>Alternativas pensadas para tus necesidades visuales.</p>
+        </div>
+
+        <div class="galeria-tarjeta">
+            <img src="imagenes/monturas3.jpg" alt="Monturas elegantes">
+            <h3>Estilo y comodidad</h3>
+            <p>Encuentra una montura que vaya contigo.</p>
+        </div>
+    </div>
+</section>
+
+        <section id="sedes">
+            <h2>Nuestras sedes</h2>
+            <p>
+                Contamos con puntos de atención en Miraflores,
+                San Juan de Miraflores y Los Olivos.
+            </p>
+
+
+            <div class="ubicaciones-contenedor">
+
+    <div class="ubicacion">
+
+        <h3>Miraflores</h3>
+        <p>Av. Petit Thouars 5075</p>
+        <p>Referencia: Al lado del banco BBVA .</p>
+        <p>Atención previa coordinación por WhatsApp.</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Av.+Petit+Thouars+5075,+Miraflores,+Lima,+Peru" target="_blank">
+            Cómo llegar
+        </a>
+    </div>
+
+    <div class="ubicacion">
+        
+        <h3>San Juan de Miraflores</h3>
+        <p>Pedro Bertonelli 630</p>
+        <p>Referencia: Frente de la sede del IPD.</p>
+        <p>Atención previa coordinación por WhatsApp.</p>
+        <a href="https://www.google.com/maps/place/Pedro+Bertonelli+630,+San+Juan+de+Miraflores+15801/@-12.1630892,-76.9760092,17z/data=!3m1!4b1!4m6!3m5!1s0x9105b850782c09ad:0x56eae0600073b4c7!8m2!3d-12.1630945!4d-76.9734343!16s%2Fg%2F11rp3bfvyx?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank">
+            Cómo llegar
+        </a>
+    </div>
+
+    <div class="ubicacion">
+        <h3>Los Olivos</h3>
+        <p>Los Olivos, Lima</p>
+        <p>Atención previa coordinación por WhatsApp.</p>
+        
+
+</div>
+        </section>
+
+<section class="contacto" id="contacto">
+
+    <h2>Contáctanos</h2>
+
+    <p class="contacto-descripcion">
+        Estamos listos para atenderte.
+        Coordina tu consulta con nosotros por WhatsApp.
+    </p>
+
+    <div class="contacto-contenedor">
+
+        <div class="contacto-tarjeta">
+            <h3>Comunícate con nosotros</h3>
+
+            <p>Oscar Burga</p>
+            <strong>+51 990 142 054</strong>
+
+            <div class="contacto-botones">
+                <a href="tel:+51990142054">Llamar</a>
+
+                <a href="https://wa.me/51990142054?text=Hola%2C%20estoy%20interesado%2Fa%20en%20los%20servicios%20de%20GRUPO%20VISION.%20Quisiera%20recibir%20informaci%C3%B3n%20sobre%20sus%20servicios%20y%20atenci%C3%B3n"
+                   target="_blank">WhatsApp</a>
+            </div>
+
+            <hr>
+
+            <p>Raul Burga</p>
+            <strong>+51 972 106 655</strong>
+
+            <div class="contacto-botones">
+                <a href="tel:+51972106655">Llamar</a>
+
+                <a href="https://wa.me/51972106655?text=Hola%2C%20estoy%20interesado%2Fa%20en%20los%20servicios%20de%20GRUPO%20VISION.%20Quisiera%20recibir%20informaci%C3%B3n%20sobre%20sus%20servicios%20y%20atenci%C3%B3n"
+                   target="_blank">WhatsApp</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="pie-pagina">
+
+    <div class="pie-contenido">
+
+        <div class="pie-marca">
+            <img src="imagenes/image1.png"
+                 alt="Logotipo de GRUPO VISION">
+
+            <p>Especialistas en óptica y oftalmología</p>
+        </div>
+
+        <div class="pie-enlaces">
+            <h3>Enlaces rápidos</h3>
+            <a href="#inicio">Inicio</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#ubicaciones">Ubicaciones</a>
+            <a href="#contacto">Contacto</a>
+        </div>
+
+        <div class="pie-contacto">
+            <h3>Contáctanos</h3>
+            <p>+51 990 142 054</p>
+            <p>+51 972 106 655</p>
+            <p>Lima, Perú</p>
+        </div>
+
+    </div>
+
+    <div class="pie-final">
+        <p>© 2026 GRUPO VISION. Todos los derechos reservados.</p>
+    </div>
+
+</footer>
+
+
+<div class="whatsapp-flotante">
+
+    <button 
+    display: flex;
+align-items: center;
+justify-content: center;
+class="whatsapp-boton"
+            onclick="toggleWhatsApp()"
+            aria-label="Abrir opciones de WhatsApp">
+            
+        
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="35"
+     height="35"
+     viewBox="0 0 24 24"
+     fill="white"
+     aria-hidden="true">
+    <path d="M12.04 2C6.58 2 2.14 6.44 2.14 11.9c0 1.75.46 3.4 1.26 4.83L2 22l5.4-1.42a9.9 9.9 0 0 0 4.64 1.18h.01c5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2zm0 18.1h-.01a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.2.84.85-3.12-.2-.32a8.2 8.2 0 1 1 7.04 3.92zm4.5-6.15c-.25-.13-1.48-.73-1.71-.81-.23-.08-.4-.13-.56.13-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.02-1.25-.75-.67-1.25-1.5-1.4-1.75-.15-.25-.02-.39.11-.51.12-.12.25-.29.38-.44.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.08 0 1.23.9 2.42 1.02 2.59.13.17 1.77 2.71 4.29 3.8.6.26 1.07.42 1.44.54.6.19 1.14.16 1.57.1.48-.07 1.48-.6 1.69-1.19.21-.58.21-1.08.15-1.19-.06-.1-.23-.17-.48-.29z"/>
+</svg>
+
+    </button>
+
+    <div class="whatsapp-menu" id="whatsappMenu">
+        <h3>¡Hablemos!</h3>
+        <p>Elige un número para comunicarte:</p>
+
+        <a href="https://wa.me/51990142054?text=Hola%2C%20estoy%20interesado%2Fa%20en%20los%20servicios%20de%20GRUPO%20VISION.%20Quisiera%20recibir%20informaci%C3%B3n%20sobre%20sus%20servicios%20y%20atenci%C3%B3n"
+           target="_blank">
+            +51 990 142 054
+        </a>
+
+        <a href="https://wa.me/51972106655?text=Hola%2C%20estoy%20interesado%2Fa%20en%20los%20servicios%20de%20GRUPO%20VISION.%20Quisiera%20recibir%20informaci%C3%B3n%20sobre%20sus%20servicios%20y%20atenci%C3%B3n"
+           target="_blank">
+            +51 972 106 655
+        </a>
+    </div>
+
+
+<script>
+    function toggleWhatsApp() {
+        const menu = document.getElementById("whatsappMenu");
+        menu.classList.toggle("activo");
+    }
+
+function toggleMenu() {
+    const menu = document.getElementById("menuNavegacion");
+    menu.classList.toggle("menu-abierto");
+}
+
+function cerrarMenu() {
+    const menu = document.getElementById("menuNavegacion");
+    menu.classList.remove("menu-abierto");
+}
+
+
+</script>
+
+
+</body>
+</html>
